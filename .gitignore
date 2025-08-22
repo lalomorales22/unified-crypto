@@ -1,0 +1,56 @@
+## Rust build output
+/target/
+**/target/
+
+## Cargo
+# For applications, keep Cargo.lock committed (recommended).
+# For pure libraries, consider ignoring Cargo.lock by uncommenting the next line.
+# Cargo.lock
+
+## Rust tooling backups
+**/*.rs.bk
+
+## Benchmarks and profiling
+/criterion/
+**/*.profraw
+**/*.profdata
+coverage/
+target/llvm-cov/
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+*.dSYM/
+
+## Editors/IDEs
+.vscode/
+.idea/
+*.iml
+.fleet/
+*.code-workspace
+
+## Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+## Env files (keep examples tracked)
+.env
+.env.*
+!.env.example
+
+## Common binaries (outside target)
+*.exe
+*.out
+*.a
+*.so
+*.dylib
