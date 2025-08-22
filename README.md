@@ -1,4 +1,4 @@
-# UnifiedCrypto
+# Unified Cryptography
 
 **One cryptographic system to rule them all.**
 
